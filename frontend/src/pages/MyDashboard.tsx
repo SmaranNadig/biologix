@@ -83,7 +83,7 @@ export default function MyDashboard() {
                         My Data Analytics
                     </div>
                     <h1 className="font-display text-4xl font-bold text-foreground mb-2">
-                        Your Bioafety Incident Report Data <span className="text-gradient">Analytics</span>
+                        Your BioSafety Incident Report Data <span className="text-gradient">Analytics</span>
                     </h1>
                     <p className="text-lg text-muted-foreground">
                         Upload your biosafety incident reports to get personalized insights and analysis
