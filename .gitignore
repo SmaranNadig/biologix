@@ -1,0 +1,63 @@
+# .gitignore for BioLogix Project
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Models (large files - will need to be generated locally)
+models/*.pkl
+models/bertopic_model/
+models/topic_info.csv
+models/documents_with_topics.csv
+
+# Data files (some will be regenerated locally)
+data/advanced_synthetic_incidents.csv
+temp_uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/bun.lockb
+
+# Exclude documentation folder
+docs/
+
+# Exclude legacy code
+LEGACY_ARCHIVE/
+
+# Test files
+tests/
+notebooks/
+test_enhancements.py
