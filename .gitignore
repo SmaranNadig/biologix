@@ -61,3 +61,12 @@ LEGACY_ARCHIVE/
 tests/
 notebooks/
 test_enhancements.py
+
+# Specific ignored files
+GrammarlyInstaller.chfyB524Avkl4e7Nyy3O.exe
+DSA_EL_Phase1.pptx
+DSA_EL_Initial Pages.docx.pdf
+BioLogix_Research_Paper.md
+
+# Ignore all csv files
+*.csv
